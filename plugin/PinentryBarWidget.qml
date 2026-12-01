@@ -269,7 +269,7 @@ PluginComponent {
         id: tooltipLoader
 
         active: false
-        sourceComponent: DankTooltip {}
+        sourceComponent: DTooltip {}
     }
 
     Binding {
@@ -282,7 +282,7 @@ PluginComponent {
         restoreMode: Binding.RestoreBindingOrValue
     }
 
-    DankFocusGrab {
+    DFocusGrab {
         windows: root.hostWindow ? [root.hostWindow] : []
         wanted: root.hosting && root.effectiveFocus === "take" && KeyboardFocus.wantsGrab(true, null)
     }

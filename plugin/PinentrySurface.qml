@@ -205,7 +205,7 @@ Item {
             // Overlay rather than reserving space and reflowing every window.
             exclusiveZone: 0
 
-            DankFocusGrab {
+            DFocusGrab {
                 windows: [strip]
                 wanted: root.active && root.effectiveFocus === "take" && KeyboardFocus.wantsGrab(true, null)
             }

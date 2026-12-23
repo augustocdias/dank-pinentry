@@ -2,7 +2,7 @@
   "id": "dankbarPinentry",
   "name": "DankBar Pinentry",
   "description": "Renders pinentry and askpass prompts inside DankMaterialShell, paired with the dank-pinentry and dank-askpass binaries.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "augustocdias",
   "icon": "vpn_key",
   "type": "composite",
